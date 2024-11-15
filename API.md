@@ -30,7 +30,7 @@ Handles image uploads and stores them in Cloudinary cloud storage.
   "url": "string",
   "secure_url": "string"
 }
-
+```
 Configuration
 Required environment variables:
 ```
